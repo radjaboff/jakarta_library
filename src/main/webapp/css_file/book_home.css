@@ -1,0 +1,500 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================================================
+   1. GLOBAL STYLES & RESET
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%) !important;
+    min-height: 100vh;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* ==========================================================================
+   2. NAVBAR STYLES
+   ========================================================================== */
+.custom-navbar {
+    background: rgba(15, 23, 42, 0.85) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 12px 0;
+}
+
+/* Logo va Glow effekti */
+.navbar-brand {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand i {
+    color: #a855f7;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: #c084fc !important;
+    text-shadow: 0 0 12px rgba(168, 85, 247, 0.8);
+}
+
+.navbar-brand:hover i {
+    color: #c084fc;
+    filter: drop-shadow(0 0 10px #a855f7);
+    transform: scale(1.1);
+}
+
+/* Nav Linklar (Home, Books, About) */
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.75) !important;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 8px 16px !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #ffffff !important;
+    background: rgba(168, 85, 247, 0.15);
+    text-shadow: 0 0 8px rgba(192, 132, 252, 0.9);
+    box-shadow: inset 0 0 8px rgba(168, 85, 247, 0.3);
+}
+
+/* Right Nav Alignment & Buttons */
+.right-nav-group {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.nav-search-form {
+    display: flex !important;
+    align-items: center !important;
+    margin: 0 !important;
+    height: 36px !important;
+}
+
+.nav-search-input {
+    height: 36px !important;
+    padding: 0 12px !important;
+    font-size: 0.875rem !important;
+    border-top-left-radius: 8px !important;
+    border-bottom-left-radius: 8px !important;
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-right: none !important;
+    color: #ffffff !important;
+}
+
+.nav-search-btn {
+    height: 36px !important;
+    padding: 0 14px !important;
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    border-top-right-radius: 8px !important;
+    border-bottom-right-radius: 8px !important;
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%) !important;
+    border: none !important;
+    color: #ffffff !important;
+}
+
+.btn-auth {
+    height: 36px !important;
+    padding: 0 18px !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    border-radius: 8px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-auth-outline {
+    color: #f8fafc !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    background: transparent !important;
+}
+
+.btn-auth-outline:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+}
+
+.btn-auth-solid {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%) !important;
+    border: none !important;
+}
+
+.btn-auth-solid:hover {
+    opacity: 0.95;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
+}
+
+/* ==========================================================================
+   3. HERO BANNER
+   ========================================================================== */
+.hero-section {
+    padding: 90px 20px 60px;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #ffffff 0%, #c084fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: #94a3b8;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.btn-hero-primary {
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-hero-primary:hover {
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
+}
+
+.btn-hero-secondary {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-hero-secondary:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* ==========================================================================
+   4. STATS SECTION
+   ========================================================================== */
+.stats-section {
+    padding: 40px 0;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+}
+
+.stat-card h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #c084fc;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    color: #94a3b8;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   5. FEATURED BOOKS SECTION
+   ========================================================================== */
+.content-section {
+    padding: 60px 0 90px;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.book-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 15px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(168, 85, 247, 0.4);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.book-badge {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    background: rgba(168, 85, 247, 0.2);
+    color: #c084fc;
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.book-cover {
+    height: 160px;
+    background: rgba(15, 23, 42, 0.5);
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.book-icon {
+    font-size: 3rem;
+    color: #a855f7;
+}
+
+.book-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #ffffff;
+}
+
+.book-author {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+.btn-read {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn-read:hover {
+    background: #a855f7;
+    color: #ffffff;
+    border-color: #a855f7;
+}
+
+/* ==========================================================================
+   6. BOOK LIST TABLE STYLES
+   ========================================================================== */
+.style-table-container {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.custom-table {
+    --bs-table-bg: transparent;
+    color: #ffffff;
+}
+
+.custom-table thead th {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding-bottom: 16px;
+}
+
+.custom-table tbody td {
+    padding: 16px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.table-book-icon {
+    width: 38px;
+    height: 38px;
+    background: rgba(168, 85, 247, 0.12);
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-purple-subtle {
+    background: rgba(168, 85, 247, 0.15) !important;
+    border: 1px solid rgba(168, 85, 247, 0.3);
+}
+
+.text-purple {
+    color: #c084fc !important;
+}
+
+/* ==========================================================================
+   7. AUTH & FORM PAGES (LOGIN, REGISTER, UPDATE)
+   ========================================================================== */
+.auth-wrapper {
+    min-height: calc(100vh - 70px);
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+}
+
+.auth-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    height: fit-content !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.auth-icon-box {
+    width: 60px;
+    height: 60px;
+    background: rgba(168, 85, 247, 0.15);
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+.auth-header h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.auth-header p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.auth-card .form-label {
+    font-family: inherit;
+    font-size: 0.875rem;
+    color: #cbd5e1;
+    margin-bottom: 6px;
+}
+
+.auth-card .input-group-text {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-right: none !important;
+    color: #94a3b8 !important;
+    border-top-left-radius: 10px !important;
+    border-bottom-left-radius: 10px !important;
+}
+
+.auth-card .form-control {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-left: none !important;
+    color: #ffffff !important;
+    height: 46px;
+    font-size: 0.95rem;
+    border-top-right-radius: 10px !important;
+    border-bottom-right-radius: 10px !important;
+}
+
+.auth-card .form-control:focus {
+    box-shadow: none !important;
+    border-color: #a855f7 !important;
+}
+
+.auth-card .input-group:focus-within .input-group-text {
+    border-color: #a855f7 !important;
+    color: #c084fc !important;
+}
+
+.auth-card .form-select.custom-select {
+    background-color: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-left: none !important;
+    color: #ffffff !important;
+    height: 46px;
+    font-size: 0.95rem;
+    border-top-right-radius: 10px !important;
+    border-bottom-right-radius: 10px !important;
+}
+
+.auth-card .form-select.custom-select option {
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+.auth-card .form-select.custom-select:focus {
+    box-shadow: none !important;
+    border-color: #a855f7 !important;
+}
+
+.btn-auth-submit {
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%) !important;
+    color: #ffffff !important;
+    height: 46px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+    border-radius: 10px !important;
+    border: none !important;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+    transition: all 0.2s ease !important;
+}
+
+.btn-auth-submit:hover {
+    opacity: 0.95;
+    transform: translateY(-1px);
+}
+
+.auth-footer p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.auth-footer a {
+    color: #c084fc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}

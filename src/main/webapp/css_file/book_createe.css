@@ -1,0 +1,188 @@
+/* Premium modern design for Book Create Page */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/** {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f8fafc;
+    padding: 20px;
+}
+
+.form-card {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+}
+
+.form-header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+p.subtitle {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #cbd5e1;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    background: rgba(15, 23, 42, 0.9);
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 0.9rem;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px -5px rgba(16, 185, 129, 0.4);
+    margin-top: 1rem;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 25px -5px rgba(16, 185, 129, 0.5);
+}
+
+.btn-back {
+    display: block;
+    text-align: center;
+    margin-top: 1.2rem;
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.btn-back:hover {
+    color: #f8fafc;
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body{
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+}
+.navbar.navbar-expand-lg.bg-body-tertiary {
+    background-color: #175eb683 !important;
+}
+.navbar-brand{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+}
+
+.collapse.navbar-collapse{
+    margin-left: 940px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.nav-link-active1{
+    border-radius: 5px;
+}
+.nav-link-active2{
+    border-radius: 5px;
+    margin-left: 10px;
+}
+.d-flex{
+    width: 300px;
+    height: 45px;
+}
+.formcha{
+    margin: 50px;
+    margin-left: 17%;
+    height: 600px;
+    width: 1100px;
+    text-align: center;
+    border: 1px solid black;
+}
+.mb-3{
+    margin: 20px;
+    padding: 20px;
+}
+.form-label{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 25px;
+}
+.form-control{
+    text-align: center;
+    height: 54px;
+    background: transparent;
+}
+.form-control:focus{
+
+    background: transparent;
+}
+.btn.btn-primary{
+    height: 54px;
+}
+.btn-primary{
+    width: 200px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
